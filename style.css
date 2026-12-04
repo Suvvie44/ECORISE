@@ -135,7 +135,8 @@ nav a:hover {
 }
 /* This section controls the size of the tree pictures */
 .tree-card img {
-    width: 500px;
+    width: 100%;
+    max-width: 500px;
     height: 300px;
     object-fit: cover;
     border-radius: 10px;
