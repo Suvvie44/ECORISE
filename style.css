@@ -1,0 +1,168 @@
+/* This section controls the overall appearance of the website */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef7ee;
+    color: #234d20;
+    margin: 0;
+    text-align: center;
+}
+
+/* This section styles the main heading on the page */
+h1 {
+    color: #1b5e20;
+    font-size: 40px;
+    margin-top: 40px;
+}
+
+/* This section styles the smaller headings and paragraphs */
+h2, h3, p {
+    margin: 20px;
+    line-height: 1.6;
+}
+
+/* This section styles the links */
+a {
+    color: #2e7d32;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #145a18;
+    text-decoration: underline;
+}
+/* This section styles the navigation bar */
+nav {
+    background-color: #1b5e20;
+    padding: 15px;
+}
+
+/* This section styles the navigation links */
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* This section changes the link when the mouse is over it */
+nav a:hover {
+    color: #1dc423;
+}.hero {
+    background-image: url("envbackg.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 100px 20px;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 50px;
+}
+
+.hero p {
+    font-size: 20px;
+}
+/* This section styles the introduction content */
+.introduction {
+    background-color: white;
+    width: 80%;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.introduction h2 {
+    color: #1b5e20;
+}
+
+.introduction p {
+    font-size: 18px;
+}
+/* This section styles the Learn More button */
+.learn-button {
+    display: inline-block;
+    background-color: #2e7d32;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    margin: 20px;
+    text-decoration: none;
+}
+
+/* This section changes the button when the user hovers over it */
+.learn-button:hover {
+    background-color: #1b5e20;
+    color: white;
+}
+/* This section styles the information boxes */
+.info-box {
+    background-color: white;
+    width: 80%;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.info-box h1 {
+    font-size: 30px;
+    margin-top: 10px;
+}
+
+.info-box h3 {
+    font-weight: normal;
+}
+/* This section styles each tree information card */
+.tree-card {
+    background-color: white;
+    width: 80%;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.tree-card h2 {
+    color: #1b5e20;
+}
+
+.tree-card h3 {
+    font-weight: normal;
+}
+/* This section controls the size of the tree pictures */
+.tree-card img {
+    width: 500px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+/* This section makes the tree card move slightly when the mouse is over it */
+.tree-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+/* This section styles the contact form */
+input, textarea {
+    width: 80%;
+    padding: 10px;
+    margin: 5px;
+}
+
+/* This section styles the send button */
+button {
+    background-color: #2e7d32;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#response {
+    color: #1b5e20;
+    font-weight: bold;
+    font-size: 18px;
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+    <a href="HomeEco.html">Home</a>
+    <a href="AboutUsEco.html">About Us</a>
+    <a href="OurTreesEco.html">Our Trees</a>
+    <a href="EnvornthreatEco.html">Environmental Threats</a>
+    <a href="ContactUsEco.html">Contact Us</a>
+</nav>
+    <h2>Very simple:<br>
+     <div class="tree-card">
+    <h2>Get Involved</h2>
+
+    <h3>
+        Want to support our movement or organize
+        environmental activities with us?
+        Get in touch!
+    </h3>
+</div>
+<!-- Box for name -->
+<!-- email -->
+<!-- mesage -->
+<!-- Then send message button -->
+<button type="button" onclick="showMessage()">
+    Connect with us
+</button>
+<script>
+    function showMessage() {
+        document.getElementById("response").innerHTML =
+        "Thank you for supporting ECORISE! 🌳";
+    }
+</script>
+
+<p id="response"></p>
+<div class="tree-card">
+    <h2>Contact Us</h2>
+
+    <form>
+        <label>Name:</label><br>
+        <input type="text" placeholder="Enter your name"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" placeholder="Enter your email"><br><br>
+
+        <label>Message:</label><br>
+        <textarea placeholder="Write your message"></textarea><br><br>
+
+        <button type="submit">Send Message</button>
+    </form>
+</div>
+</body>
+</html>
